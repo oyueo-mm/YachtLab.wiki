@@ -8,6 +8,7 @@
 | 문서 | 내용 |
 |---|---|
 | [STATUS](현재-운영-상태) | 현재 운영 버전·기능 플래그·진행 중인 사이클·차단 항목 (현재 사실만) |
+| [MASTER-ROADMAP](https://github.com/oyueo-mm/YachtLab/blob/main/docs/context/MASTER-ROADMAP.md) | 전체 개발·연구·출시 준비 로드맵, 작업별 상태·우선순위·의존성·승인 필요 여부 |
 | [POLICIES](현행-정책) | 지금 효력이 있는 결정의 분야별 색인, 대체·폐기된 결정, 결정 번호 규칙 |
 | [LESSONS](재발-방지) | 반복된 실패와 재발 방지 지침 |
 | [작업 상태 기록](https://github.com/oyueo-mm/YachtLab/blob/main/docs/context/tasks/README.md) | 작업별 JSON 상태(브랜치·HEAD·테스트·다음 단계), 재개 절차 |
