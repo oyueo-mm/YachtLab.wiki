@@ -149,6 +149,7 @@
 - 원래 연구 문서: [DP](https://github.com/oyueo-mm/YachtLab/blob/main/training/dp/README.md), [경쟁형 v1](https://github.com/oyueo-mm/YachtLab/blob/main/docs/COMPETITIVE-RESEARCH.md), [경쟁형 v2 및 연구 파일럿](https://github.com/oyueo-mm/YachtLab/blob/main/docs/INTEGRATED-RESEARCH.md)
 - 실제 워크플로: [배포](https://github.com/oyueo-mm/YachtLab/blob/main/.github/workflows/deploy.yml), [리그](https://github.com/oyueo-mm/YachtLab/blob/main/.github/workflows/integrated-research.yml), [대규모 확증](https://github.com/oyueo-mm/YachtLab/blob/main/.github/workflows/confirm-v2.yml)
 - AI 모델·Effort 배정·사용량 정책(DEVOPS-4): [AI-RESOURCE-POLICY](https://github.com/oyueo-mm/YachtLab/blob/main/docs/operations/AI-RESOURCE-POLICY.md)
+- 전략 퍼즐 화면·정답 연출·결과 화면 개편(PUZZLE-UX-2): [PUZZLE-UX-2](https://github.com/oyueo-mm/YachtLab/blob/main/docs/operations/PUZZLE-UX-2.md)
 
 ## 문서 정확성 규칙
 
