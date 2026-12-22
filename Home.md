@@ -176,6 +176,7 @@
 - 실제 워크플로: [배포](https://github.com/oyueo-mm/YachtLab/blob/main/.github/workflows/deploy.yml), [리그](https://github.com/oyueo-mm/YachtLab/blob/main/.github/workflows/integrated-research.yml), [대규모 확증](https://github.com/oyueo-mm/YachtLab/blob/main/.github/workflows/confirm-v2.yml)
 - AI 모델·Effort 배정·사용량 정책(DEVOPS-4): [AI-RESOURCE-POLICY](https://github.com/oyueo-mm/YachtLab/blob/main/docs/operations/AI-RESOURCE-POLICY.md)
 - 전략 퍼즐 화면·정답 연출·결과 화면 개편(PUZZLE-UX-2): [PUZZLE-UX-2](https://github.com/oyueo-mm/YachtLab/blob/main/docs/operations/PUZZLE-UX-2.md)
+- 전 화면 디자인 점검·연구실 비교 후보(DESIGN-REVIEW-1): [DESIGN-REVIEW-1](https://github.com/oyueo-mm/YachtLab/blob/main/docs/design/DESIGN-REVIEW-1.md)
 - UI 품질 영구 정책·레이아웃 자동 검증(VISUAL-QA-1): [UI-QUALITY-POLICY](https://github.com/oyueo-mm/YachtLab/blob/main/docs/operations/UI-QUALITY-POLICY.md)
 
 ## 문서 정확성 규칙
